@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-Senior Backend Engineer specialized in **Laravel**, scalable API design, systems architecture, and high-impact integrations.  
+Senior Backend Engineer specialized in **Laravel** and **Symfony**, scalable API design, systems architecture, and high-impact integrations.  
 I build reliable, long-term maintainable products powering real businesses — payment gateways, automation engines, CRMs, education platforms, and multi-integration SaaS systems.
 
 I combine **clean architecture**, **solid engineering principles**, and **business-oriented decision making** to deliver solutions that scale.
@@ -17,7 +17,7 @@ I combine **clean architecture**, **solid engineering principles**, and **busine
 
 ## 🧩 Core Skills
 
-- **Laravel / PHP 8+** (Eloquent, Queues, Events, Horizon, Policies, Testing)  
+- **Laravel / Symfony PHP 8+** (Eloquent, Queues, Events, Horizon, Policies, Testing)  
 - **Architecture:** Clean Architecture, SOLID, DDD-light, modular design  
 - **API Engineering:** REST, OAuth2, webhooks, multi-service orchestration  
 - **Integrations:** Bitrix24, RD Station, Meta Ads, Google Analytics, Omie, Shopify, Cielo, Rede, Pix  
